@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>كنتاكي هوم — الاتصال بنا</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-name">كنتاكي هوم</a>
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <ul class="nav-list">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html">عن الموقع</a></li>
+          <li><a href="contact.html" class="active">الاتصال بنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-section">
+      <div class="container">
+        <h1>الاتصال بنا</h1>
+        <p>يمكنك التواصل مع كنتاكي هوم في القاسم، محافظة بابل لإرسال استفسارك أو ملاحظاتك عبر النموذج التالي.</p>
+
+        <div class="contact-info">
+          <h2>معلومات التواصل</h2>
+          <p><strong>العنوان:</strong> القاسم، محافظة بابل، العراق</p>
+          <p><strong>رقم الهاتف:</strong> 07700000000</p>
+        </div>
+
+        <form id="contact-form" class="contact-form">
+          <div class="form-group">
+            <label for="name">الاسم</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">البريد الإلكتروني</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">الموضوع</label>
+            <input type="text" id="subject" name="subject" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message">الرسالة</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary">إرسال الرسالة</button>
+          <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>كنتاكي هوم — القاسم، محافظة بابل | هاتف: 07700000000</p>
+      <p>جميع الحقوق محفوظة © 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

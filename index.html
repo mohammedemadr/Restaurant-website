@@ -1,38 +1,86 @@
-<img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=700" alt="باستا">
-                    <div class="food-info">
-                        <h3>باستا إيطالية</h3>
-                        <p>باستا شهية مع الصلصة الكريمية.</p>
-                        <div class="food-bottom">
-                            <span class="price">8,000 د.ع</span>
-                            <button class="add-button" data-name="باستا إيطالية" data-price="8000">أضف للسلة +</button>
-                        </div>
-                    </div>
-                </div>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>كنتاكي هوم — الرئيسية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-name">كنتاكي هوم</a>
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">الرئيسية</a></li>
+          <li><a href="about.html">عن الموقع</a></li>
+          <li><a href="contact.html">الاتصال بنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-                <div class="food-card">
-                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700" alt="بيتزا خضار">
-                    <div class="food-info">
-                        <h3>بيتزا الخضار</h3>
-                        <p>بيتزا بالخضروات الطازجة والجبن.</p>
-                        <div class="food-bottom">
-                            <span class="price">9,000 د.ع</span>
-                            <button class="add-button" data-name="بيتزا الخضار" data-price="9000">أضف للسلة +</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="food-card">
-                    <img src="https://images.unsplash.com/photo-1576402187878-974f70c890a5?w=700" alt="دجاج">
-                    <div class="food-info">
-                        <h3>دجاج مقرمش</h3>
-                        <p>قطع دجاج مقرمشة مع البطاطا.</p>
-                        <div class="food-bottom">
-                            <span class="price">8,000 د.ع</span>
-                            <button class="add-button" data-name="دجاج مقرمش" data-price="8000">أضف للسلة +</button>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
+  <main>
+    <section class="hero-section">
+      <div class="container">
+        <h1>مرحباً بكم في كنتاكي هوم</h1>
+        <p>تقديم وجبات متنوعة وأطباق شهية في قضاء القاسم، محافظة بابل.</p>
+        <a href="contact.html" class="btn-primary">تواصل معنا</a>
+      </div>
     </section>
+
+    <section class="highlights-section">
+      <div class="container">
+        <h2>أبرز الأطباق والخدمات</h2>
+        <div class="cards-grid">
+          <article class="food-card">
+            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=700" alt="طبق باستا إيطالية بالصلصة الكريمية">
+            <div class="food-info">
+              <h3>باستا إيطالية</h3>
+              <p>باستا شهية مع الصلصة الكريمية.</p>
+              <div class="food-bottom">
+                <span class="price">8,000 د.ع</span>
+                <button type="button" class="add-button" data-name="باستا إيطالية" data-price="8000">+ أضف للسلة</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700" alt="بيتزا الخضار بالخضروات الطازجة والجبن">
+            <div class="food-info">
+              <h3>بيتزا الخضار</h3>
+              <p>بيتزا بالخضروات الطازجة والجبن.</p>
+              <div class="food-bottom">
+                <span class="price">9,000 د.ع</span>
+                <button type="button" class="add-button" data-name="بيتزا الخضار" data-price="9000">+ أضف للسلة</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <img src="https://images.unsplash.com/photo-1576402187878-974f70c890a5?w=700" alt="قطع دجاج مقرمشة مع البطاطا">
+            <div class="food-info">
+              <h3>دجاج مقرمش</h3>
+              <p>قطع دجاج مقرمشة مع البطاطا.</p>
+              <div class="food-bottom">
+                <span class="price">8,000 د.ع</span>
+                <button type="button" class="add-button" data-name="دجاج مقرمش" data-price="8000">+ أضف للسلة</button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p id="selection-status" class="selection-status" aria-live="polite">لم يتم اختيار أطباق بعد.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>كنتاكي هوم — القاسم، محافظة بابل | هاتف: 07700000000</p>
+      <p>جميع الحقوق محفوظة © 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
